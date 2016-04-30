@@ -1,12 +1,12 @@
 # Sampling Assignment
 
 ## 1. Critical Reading
-Rabe-Hesketh, S. and Skrondal, A. (2006) Multilevel modelling of complex survey data. Journal
-of the Royal Statistical Society, Series A, 169, 805–827.
-
 Select one of these articles and select another article, about the same theme, but not in the above
 list. discuss critically. Providing a summary of the key ingredients is fine, but your own opinion
 should play a very prominent role. What do you (dis)agree with and why?
+
+* Rabe-Hesketh, S. and Skrondal, A. (2006) Multilevel modelling of complex survey data. Journal
+of the Royal Statistical Society, Series A, 169, 805–827.
 
 ## 2. Analysis of Survey Data
 
