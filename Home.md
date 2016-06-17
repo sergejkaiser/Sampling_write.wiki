@@ -9,6 +9,8 @@ should play a very prominent role. What do you (dis)agree with and why?
 
 ## Analysis of Survey Data
 
+2.C.1 Starting from the recorded variable SGP (stable GP), study the relationship between this variable and candidate predictor variables, using logistic regression. Do this analysis with and without taking the survey design into account. Use the entire database for this
+
 ## Design of Health Interview Survey
 3a. Describe, in a clear and insightful way, the systematic sampling, stratification and multistage
 sampling system in the Belgian Health Interview Survey as done in the most recent wave
