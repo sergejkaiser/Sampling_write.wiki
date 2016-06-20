@@ -7,6 +7,9 @@ should play a very prominent role. What do you (dis)agree with and why?
 
 * The problem of non response in Sample Survey, Hansen and Hurwitz (1946), JASA Vol. 41(236)
 
+* De Leeuw, To Mix or Not to Mix Data Collection Modes in Surveys
+combined with second paper
+*Response Rates for Mixed-Mode Surveys Using Mail and E-mail/Web
 ## Analysis of Survey Data
 
 2.C.1 Starting from the recorded variable SGP (stable GP), study the relationship between this variable and candidate predictor variables, using logistic regression. Do this analysis with and without taking the survey design into account. Use the entire database for this
